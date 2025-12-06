@@ -1,6 +1,6 @@
 ![Cover Image](https://github.com/user-attachments/assets/f2e36a43-603a-4ec3-885a-66220563fc1e)
 
-I am a skilled Senior Software Developer with over three years of experience specializing in building scalable, efficient, and innovative web and cloud-based solutions. My expertise lies in crafting robust architectures and optimizing system performance using modern technologies such as JavaScript, ReactJS, NextJS, NodeJS, and Azure services, including Azure Serverless Functions and Cosmos DB.
+I am a skilled Senior Software Developer with over four years of experience specialising in building scalable, efficient, and innovative web and cloud-based solutions. My expertise lies in crafting robust architectures and optimising system performance using modern technologies such as JavaScript, ReactJS, NextJS, NodeJS, and Azure services, including Azure Serverless Functions and Cosmos DB.
 
 Throughout my career, I have played pivotal roles in developing end-to-end software solutions, enhancing user experiences, and improving system efficiency. I have implemented advanced mechanisms such as Single Sign-On (SSO) systems, task-based workflows, and event-driven architectures that significantly boosted scalability and response times. Additionally, I have experience designing automated services that reduce manual effort and streamline complex business processes.
 
@@ -18,7 +18,7 @@ I thrive in collaborative environments, mentoring teams, and translating busines
 - 🛠 I am looking to collaborate on a product's development
 - 🍕 I like playing video games.
 - ⚡ Fun fact: **I can debug before my first coffee!**
-- 📫 How to reach me: **[your.email@example.com](mailto:msn2106@gmail.com)**
+- 📫 How to reach me: **[msn2106@gmail.com](mailto:msn2106@gmail.com)**
 
 ---
 
