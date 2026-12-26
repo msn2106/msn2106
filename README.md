@@ -1,5 +1,9 @@
 ![Cover Image](https://github.com/user-attachments/assets/f2e36a43-603a-4ec3-885a-66220563fc1e)
 
+I am a Full-stack Engineer with 6 years of experience building high-impact features that drive revenue and retention, from automated lifecycle triggers and third-party integrations to a multi-tenant SaaS platform.
+
+Currently, I work as a Software Engineer 2 at Mico, where I architect catalogue trigger and e-commerce capabilities across Shopify integrations, Redis caching, and event-driven workflows. I previously worked as a Senior Software Developer at Cogitate Technology Solutions, building scalable full-stack and serverless insurance platforms.
+
 I am a skilled Senior Software Developer with over four years of experience specialising in building scalable, efficient, and innovative web and cloud-based solutions. My expertise lies in crafting robust architectures and optimising system performance using modern technologies such as JavaScript, ReactJS, NextJS, NodeJS, and Azure services, including Azure Serverless Functions and Cosmos DB.
 
 Throughout my career, I have played pivotal roles in developing end-to-end software solutions, enhancing user experiences, and improving system efficiency. I have implemented advanced mechanisms such as Single Sign-On (SSO) systems, task-based workflows, and event-driven architectures that significantly boosted scalability and response times. Additionally, I have experience designing automated services that reduce manual effort and streamline complex business processes.
@@ -12,13 +16,16 @@ I thrive in collaborative environments, mentoring teams, and translating busines
 
 ## 🚀 About Me
 
+- ♨ I am currently building lifecycle triggers and catalogue capabilities at **Mico**
+- 🌱 I’m interested in **Cloud Architecture & Distributed Systems**
+- 💬 Ask me about **TypeScript, JavaScript, React, Next.js, Node.js, NestJS, Azure, AWS**
 - ♨ I am currently preparing for interviews, making projects and learning some new stacks.
 - 🌱 I’m learning **Cloud Architecture & Distributed Systems & Figma**
 - 💬 Ask me about **JavaScript, React, NodeJS, Azure**
 - 🛠 I am looking to collaborate on a product's development
 - 🍕 I like playing video games.
 - ⚡ Fun fact: **I can debug before my first coffee!**
-- 📫 How to reach me: **[msn2106@gmail.com](mailto:msn2106@gmail.com)**
+- 📫 How to reach me: **[msn2106@gmail.com](mailto:msn2106@gmail.com)** / **[mayank.singh.161199@gmail.com](mailto:mayank.singh.161199@gmail.com)**
 
 ---
 
@@ -26,6 +33,7 @@ I thrive in collaborative environments, mentoring teams, and translating busines
 
 ### Frontend
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
@@ -39,22 +47,34 @@ I thrive in collaborative environments, mentoring teams, and translating busines
 ![Gulp](https://img.shields.io/badge/Gulp-CF4647?style=for-the-badge&logo=gulp&logoColor=white)
 
 ### Backend
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=for-the-badge&logo=google&logoColor=white)
 
 ### Data Visualization
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 
 ### Database
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Azure Cosmos DB](https://img.shields.io/badge/Azure%20Cosmos%20DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Amazon Aurora](https://img.shields.io/badge/Amazon%20Aurora-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
+![Amazon RDS](https://img.shields.io/badge/Amazon%20RDS-527FFF?style=for-the-badge&logo=amazonrds&logoColor=white)
 
 ### Cloud and DevOps
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![AWS](https://img.shields.io/badge/Amazon%20AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![LocalStack](https://img.shields.io/badge/LocalStack-000000?style=for-the-badge&logo=localstack&logoColor=white)
 
 ### Backend as a Service (BaaS)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
@@ -88,6 +108,52 @@ I thrive in collaborative environments, mentoring teams, and translating busines
 
 ### Static Site Generation
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+---
+
+## 💼 Experience
+
+### Software Engineer 2 — Mico
+**July 2025 – Present · Bengaluru, India**
+
+- Architected and led the Catalogue Trigger epic for price-drop and back-in-stock campaigns through structured design documentation, pre-code reviews, and parallel engineering execution.
+- Owned cross-service Shopify-to-ME integration with per-client credentials, scheduled and manual sync, shared Redis caches, and pre-login visitor tracking.
+- Reduced onboarding time by approximately 50%, accelerated catalogue ingestion by 5x, improved message delivery by 30%, and increased sales for 80% of opted-in clients.
+- Delivered Cart Abandonment, Dynamic Card UI, Parameter Filter, and Event-Trigger-v2 capabilities, contributing to stronger sales and campaign tracking.
+
+### Senior Software Developer — Cogitate Technology Solutions
+**July 2021 – July 2025 · Navi Mumbai, India**
+
+- Designed a scalable full-stack and serverless platform using Node.js, Azure Serverless Functions, Cosmos DB, GraphQL, React, and Next.js.
+- Supported 500% user growth, single-digit response times, and cut delivery cycles from 16–20 weeks to 8 weeks through JSON-configurable UIs.
+- Re-engineered asynchronous processing with Azure Event Grid and queue-triggered document pipelines, delivering a 30x performance boost, 5x faster policy generation, and 20x parallel capacity.
+- Improved downtime, security, and observability with SSO, payment gateways, Azure API Management, automated logging, and fault tolerance.
+- Accelerated insurance binding by 2x and improved quote-to-bind conversion with a Dropbox Sign e-signature workflow.
+
+---
+
+## 🚀 Personal Project
+
+### Stocksbuddha
+**Next.js, TypeScript, NestJS, MySQL, Better Auth, AWS, Hostinger**
+
+- Built a subscription-based, multi-tenant SaaS platform for SEBI-registered research analysts to deliver research and advisory workflows.
+- Implemented authentication with Better Auth, Cashfree and UPI payments, e-signature workflows, Airtel DLT SMS verification, automated Telegram recommendations, and live Upstox market-data integration.
+- Migrated hosting from AWS to Hostinger to optimise infrastructure cost and operational overhead while maintaining MySQL-backed multi-tenant isolation.
+
+---
+
+## 🏆 Recognition
+
+- **Rising Star Award** — Mico, 2025
+- **Team Excellence Award** — Mico, H1 2026
+- **Rockstar Award** — Cogitate Technology Solutions, 2022
+
+---
+
+## 🎓 Education
+
+**B.Tech. in Computer Science & Engineering** — Indraprastha University, Delhi · 2018–2021 · 80%
 
 ---
 
